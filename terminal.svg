@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="600" viewBox="0 0 640 600" role="img" aria-labelledby="t d">
+  <title id="t">Ahmet Mücahit Şafak, Backend and Database Developer</title>
+  <desc id="d">A terminal session showing role, tech stack and a multi-agent office setup.</desc>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 14px; fill: #c9d1d9; white-space: pre; }
+    .p { fill: #5dcaa5; }
+    .k { fill: #afa9ec; }
+    .h { fill: #8b949e; }
+    .l { fill: #484f58; }
+    .w { fill: #ffffff; }
+    .y { fill: #fac775; }
+    .b { fill: #85b7eb; }
+    .bar { font-size: 12px; fill: #8b949e; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="639" height="599" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <path d="M0.5 36.5 V10.5 a10 10 0 0 1 10 -10 H629.5 a10 10 0 0 1 10 10 V36.5 Z" fill="#161b22" stroke="#30363d"/>
+  <circle cx="22" cy="18.5" r="6" fill="#e24b4a"/>
+  <circle cx="42" cy="18.5" r="6" fill="#ef9f27"/>
+  <circle cx="62" cy="18.5" r="6" fill="#639922"/>
+  <text class="bar" x="320" y="23" text-anchor="middle">psql — cooyit</text>
+
+  <g xml:space="preserve">
+    <text x="24" y="70"><tspan class="p">cooyit=#</tspan> <tspan class="k">SELECT</tspan> name, role <tspan class="k">FROM</tspan> developer;</text>
+    <text x="24" y="114" class="h">        name         |             role</text>
+    <text x="24" y="136" class="l">---------------------+------------------------------</text>
+    <text x="24" y="158"> <tspan class="w">Ahmet Mücahit Şafak</tspan> <tspan class="l">|</tspan> <tspan class="y">Backend &amp; Database Developer</tspan></text>
+
+    <text x="24" y="202"><tspan class="p">cooyit=#</tspan> <tspan class="k">SELECT</tspan> layer, tools <tspan class="k">FROM</tspan> stack;</text>
+    <text x="24" y="246" class="h">  layer   |              tools</text>
+    <text x="24" y="268" class="l">----------+---------------------------------</text>
+    <text x="24" y="290"> <tspan class="b">database</tspan> <tspan class="l">|</tspan> PostgreSQL, PL/pgSQL</text>
+    <text x="24" y="312"> <tspan class="b">backend</tspan>  <tspan class="l">|</tspan> C#, .NET, ASP.NET Core, EF Core</text>
+    <text x="24" y="334"> <tspan class="b">frontend</tspan> <tspan class="l">|</tspan> TypeScript, React, Vite</text>
+    <text x="24" y="356"> <tspan class="b">also</tspan>     <tspan class="l">|</tspan> Python, R</text>
+
+    <text x="24" y="400"><tspan class="p">cooyit=#</tspan> <tspan class="k">\d+</tspan> office</text>
+    <text x="24" y="444"><tspan class="y">me</tspan>                       <tspan class="h">data model, architecture, every push</tspan></text>
+    <text x="24" y="466"><tspan class="l">└──</tspan> <tspan class="b">manager</tspan>              <tspan class="h">assigns, reviews; writes no code</tspan></text>
+    <text x="24" y="488">    <tspan class="l">├──</tspan> <tspan class="b">project desks</tspan>    <tspan class="h">one agent per project</tspan></text>
+    <text x="24" y="510">    <tspan class="l">├──</tspan> <tspan class="b">general workers</tspan>  <tspan class="h">small jobs without a desk</tspan></text>
+    <text x="24" y="532">    <tspan class="l">└──</tspan> <tspan class="b">cli tools</tspan>        <tspan class="h">Claude Code · Codex CLI · Antigravity CLI</tspan></text>
+
+    <text x="24" y="576"><tspan class="p">cooyit=#</tspan> <tspan class="h">█</tspan></text>
+  </g>
+</svg>
