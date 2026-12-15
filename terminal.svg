@@ -18,16 +18,16 @@
   <circle cx="22" cy="18.5" r="6" fill="#e24b4a"/>
   <circle cx="42" cy="18.5" r="6" fill="#ef9f27"/>
   <circle cx="62" cy="18.5" r="6" fill="#639922"/>
-  <text class="bar" x="320" y="23" text-anchor="middle">psql — cooyit</text>
+  <text class="bar" x="320" y="23" text-anchor="middle">psql — kodtigin</text>
 
   <g xml:space="preserve">
-    <text x="24" y="70"><tspan class="p">cooyit=#</tspan> <tspan class="k">SELECT</tspan> name, role <tspan class="k">FROM</tspan> developer;</text>
+    <text x="24" y="70"><tspan class="p">kodtigin=#</tspan> <tspan class="k">SELECT</tspan> name, role <tspan class="k">FROM</tspan> developer;</text>
 
     <text x="24" y="114" class="h">        name         |             role</text>
     <text x="24" y="136" class="l">---------------------+------------------------------</text>
     <text x="24" y="158"> <tspan class="w">Ahmet Mücahit Şafak</tspan> <tspan class="l">|</tspan> <tspan class="y">Backend &amp; Database Developer</tspan></text>
 
-    <text x="24" y="202"><tspan class="p">cooyit=#</tspan> <tspan class="k">SELECT</tspan> layer, tools <tspan class="k">FROM</tspan> stack;</text>
+    <text x="24" y="202"><tspan class="p">kodtigin=#</tspan> <tspan class="k">SELECT</tspan> layer, tools <tspan class="k">FROM</tspan> stack;</text>
 
     <text x="24" y="246" class="h">  layer   |              tools</text>
     <text x="24" y="268" class="l">----------+---------------------------------</text>
@@ -36,7 +36,7 @@
     <text x="24" y="334"> <tspan class="b">frontend</tspan> <tspan class="l">|</tspan> TypeScript, React, Vite</text>
     <text x="24" y="356"> <tspan class="b">also</tspan>     <tspan class="l">|</tspan> Python, R</text>
 
-    <text x="24" y="400"><tspan class="p">cooyit=#</tspan> <tspan class="k">SELECT</tspan> * <tspan class="k">FROM</tspan> work;</text>
+    <text x="24" y="400"><tspan class="p">kodtigin=#</tspan> <tspan class="k">SELECT</tspan> * <tspan class="k">FROM</tspan> work;</text>
 
     <text x="24" y="444" class="h">   project   | indicators | models | roles |   status</text>
     <text x="24" y="466" class="l">-------------+------------+--------+-------+------------</text>
@@ -44,7 +44,7 @@
     <text x="24" y="510" class="h">-- hospital accreditation platform, supported by TÜBİTAK TEYDEB</text>
     <text x="24" y="532" class="h">-- PostgreSQL · .NET Web API · React · Docker Compose</text>
 
-    <text x="24" y="576"><tspan class="p">cooyit=#</tspan> <tspan class="k">SELECT</tspan> * <tspan class="k">FROM</tspan> awards;</text>
+    <text x="24" y="576"><tspan class="p">kodtigin=#</tspan> <tspan class="k">SELECT</tspan> * <tspan class="k">FROM</tspan> awards;</text>
 
     <text x="24" y="620" class="h"> year |  result   |  project   |             my_part</text>
     <text x="24" y="642" class="l">------+-----------+------------+---------------------------------</text>
@@ -52,14 +52,14 @@
     <text x="24" y="686"> 2021 <tspan class="l">|</tspan> <tspan class="k">finalist</tspan>  <tspan class="l">|</tspan> <tspan class="w">Paksumatik</tspan> <tspan class="l">|</tspan> dataset, classification</text>
     <text x="24" y="708" class="h">-- TEKNOFEST, university level and above</text>
 
-    <text x="24" y="752"><tspan class="p">cooyit=#</tspan> <tspan class="k">SELECT</tspan> title <tspan class="k">FROM</tspan> thesis;</text>
+    <text x="24" y="752"><tspan class="p">kodtigin=#</tspan> <tspan class="k">SELECT</tspan> title <tspan class="k">FROM</tspan> thesis;</text>
 
     <text x="24" y="796" class="h">                     title</text>
     <text x="24" y="818" class="l">-----------------------------------------------</text>
     <text x="24" y="840"> <tspan class="w">GPT-2 (124M), coded piece by piece in PyTorch</tspan></text>
     <text x="24" y="862" class="h">-- feasibility of a local language model for JoyBot</text>
 
-    <text x="24" y="906"><tspan class="p">cooyit=#</tspan> <tspan class="k">\d+</tspan> office</text>
+    <text x="24" y="906"><tspan class="p">kodtigin=#</tspan> <tspan class="k">\d+</tspan> office</text>
 
     <text x="24" y="950"><tspan class="y">me</tspan>                       <tspan class="h">data model, architecture, every push</tspan></text>
     <text x="24" y="972"><tspan class="l">└──</tspan> <tspan class="b">manager</tspan>              <tspan class="h">assigns, reviews; writes no code</tspan></text>
@@ -67,6 +67,6 @@
     <text x="24" y="1016">    <tspan class="l">├──</tspan> <tspan class="b">general workers</tspan>  <tspan class="h">small jobs without a desk</tspan></text>
     <text x="24" y="1038">    <tspan class="l">└──</tspan> <tspan class="b">cli tools</tspan>        <tspan class="h">Claude Code · Codex CLI · Antigravity CLI</tspan></text>
 
-    <text x="24" y="1082"><tspan class="p">cooyit=#</tspan> <tspan class="h">█</tspan></text>
+    <text x="24" y="1082"><tspan class="p">kodtigin=#</tspan> <tspan class="h">█</tspan></text>
   </g>
 </svg>
